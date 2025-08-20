@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Available Puppies | Great Dane Puppies</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo">Great Dane Puppies</a>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="puppies.html">Available Puppies</a>
+                <a href="care.html">Care Guide</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="menu-btn" aria-label="Toggle Menu" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <main class="container page">
+        <h1>Available Puppies</h1>
+        <p>We appreciate your interest in bringing a new pet into your family! We're excited to offer you a selection of wonderful pups that are currently available in this store</p>
+
+        <div class="controls">
+            <input type="search" id="search" placeholder="Search by name..." oninput="filterPuppies()" />
+
+        </div>
+        <div id="puppy-grid" class="grid"></div>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_15.JPG" alt="Great Dane Puppy Harley">
+                <h3>Harley</h3>
+                <p>Adoption Fee:$1500</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="dane2.jpg.JPG" alt="Great Dane Puppy Harley">
+                <h3>Molly</h3>
+                <p>Adoption Fee:$900</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="dane4.JPG" alt="Great Dane Puppy Harley">
+                <h3>cara</h3>
+                <p>Adoption Fee:$1250</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="dane5.JPG" alt="Great Dane Puppy Harley">
+                <h3>Owen</h3>
+                <p>Adoption Fee:$1000</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_16.JPG" alt="Great Dane Puppy Harley">
+                <h3>sydney</h3>
+                <p>Adoption Fee:$1300</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="ARFP7671.JPG" alt="Great Dane Puppy Harley">
+                <h3>Davies</h3>
+                <p>Adoption Fee:$1200</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="BCQT9034.JPG" alt="Great Dane Puppy Harley">
+                <h3>Daisy</h3>
+                <p>Adoption Fee:$800</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="OXZZ5877.JPG" alt="Great Dane Puppy Harley">
+                <h3>Dixie</h3>
+                <p>Adoption Fee:$1300</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_07.JPG" alt="Great Dane Puppy Harley">
+                <h3>Derry</h3>
+                <p>Adoption Fee:$1150</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_08.JPG" alt="Great Dane Puppy Harley">
+                <h3>Gala</h3>
+                <p>Adoption Fee:$1000</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_10.JPG" alt="Great Dane Puppy Harley">
+                <h3>Zelda</h3>
+                <p>Adoption Fee:$1200</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_11.JPG" alt="Great Dane Puppy Harley">
+                <h3>Rumina</h3>
+                <p>Adoption Fee:$1400</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_09.JPG" alt="Great Dane Puppy Harley">
+                <h3>Zoe</h3>
+                <p>Adoption Fee:$1650</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_12.JPG" alt="Great Dane Puppy Harley">
+                <h3>Mavel</h3>
+                <p>Adoption Fee:$1100</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_13.JPG" alt="Great Dane Puppy Harley">
+                <h3>Galipso</h3>
+                <p>Adoption Fee:$1250</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_14.JPG" alt="Great Dane Puppy Harley">
+                <h3>Alluka</h3>
+                <p>Adoption Fee:$1700</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_16.JPG" alt="Great Dane Puppy Harley">
+                <h3>Willow</h3>
+                <p>Adoption Fee:$1200</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_17.JPG" alt="Great Dane Puppy Harley">
+                <h3>Tilly</h3>
+                <p>Adoption Fee:$1450</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_18.JPG" alt="Great Dane Puppy Harley">
+                <h3>Olin</h3>
+                <p>Adoption Fee:$1600</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+        <div id="puppy-grid" class="grid">
+            <div class="puppy-card" onclick="openModal('dane3.JPG', 'Harley', '$600')">
+                <img src="IMG_1628.JPG" alt="Great Dane Puppy Harley">
+                <h3>Juno</h3>
+                <p>Adoption Fee:$1050</p>
+                <div class="hero-actions">
+                    <a href="contact.html" class="btn">Message Us</a>
+                </div>
+            </div>
+        </div> <br>
+
+
+        <!-- Modal -->
+        <div id="modal" class="modal" aria-hidden="true" onclick="closeModal(event)">
+            <div class="modal-content">
+                <button class="close" onclick="closeModal(event)">×</button>
+                <img id="modal-img" alt="Selected puppy">
+                <div class="modal-info">
+                    <h3 id="modal-name"></h3>
+                    <p id="modal-fee"></p>
+                    <a href="contact.html" class="btn">Adopt this Puppy</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <h3>Contact Information</h3>
+
+            <p>- Email: [your email address]</p><br>
+            <p>- Phone: [your phone number]</p><br>
+            <p>- Address: [your physical address]</p><br>
+
+            <h3>Social Media Links</h3>
+
+            <p>- Follow us on Facebook: [Facebook link]</p><br>
+            <p>- Follow us on Instagram: [Instagram link]</p>
+
+
+            <h3>Newsletter Signup</h3>
+
+            <p>- Stay updated on new puppies, promotions, and more! Sign up for our newsletter: [newsletter signup link]</p><br>
+
+
+
+            <br>
+            <p>- About Us: [about page link]</p>
+            <br>
+            <p>- Puppies Available: [puppies page link]</p>
+            <br>
+            <p>- Adoption Process: [adoption process page link]</p>
+            <br>
+            <p>- Contact Us: [contact page link]</p><br>
+
+
+            <P>- Home 🏡 of Danes is dedicated to finding forever homes for our Great Dane puppies. All puppies are raised with love and care.</P><br><br>
+            <p>© <span id="year"></span> Great Dane Puppies. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

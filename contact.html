@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact | Great Dane Puppies</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon.icon.JPG">
+</head>
+<style>
+    body {
+        background-image: url(PTER3081.JPG);
+        background-size: contain;
+        --text: #1429a3;
+    }
+</style>
+
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a href="index.html" class="logo">🐾HOME OF DANES🐾</a>
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="puppies.html">Available Puppies</a>
+                <a href="care.html">Care Guide</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <button class="menu-btn" aria-label="Toggle Menu" onclick="toggleMenu()">☰</button>
+        </div>
+    </header>
+
+    <main class="container page">
+        <h1>Contact Us</h1>
+        <p>Use the form below to send us an adoption inquiry. We’ll get back to you shortly.</p>
+
+        <form id="contact-form" class="form" onsubmit="return mailtoSubmit(event)">
+            <div class="field">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" required />
+            </div>
+            <div class="field">
+                <label for="email">Email</label>
+                <input type="email" id="email" required />
+            </div>
+            <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" rows="6" required></textarea>
+            </div>
+            <button class="btn" type="submit">Submit Inquiry</button>
+        </form>
+
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <h3>Contact Information</h3>
+
+            <p>- Email: [your email address]</p><br>
+            <p>- Phone: [your phone number]</p><br>
+            <p>- Address: [your physical address]</p><br>
+
+            <h3>Social Media Links</h3>
+
+            <p>- Follow us on Facebook: [Facebook link]</p><br>
+            <p>- Follow us on Instagram: [Instagram link]</p>
+
+
+            <h3>Newsletter Signup</h3>
+
+            <p>- Stay updated on new puppies, promotions, and more! Sign up for our newsletter: [newsletter signup link]</p><br>
+
+
+
+            <br>
+            <p>- About Us: [about page link]</p>
+            <br>
+            <p>- Puppies Available: [puppies page link]</p>
+            <br>
+            <p>- Adoption Process: [adoption process page link]</p>
+            <br>
+            <p>- Contact Us: [contact page link]</p><br>
+
+
+            <P>- Home 🏡 of Danes is dedicated to finding forever homes for our Great Dane puppies. All puppies are raised with love and care.</P><br><br>
+            <p>© <span id="year"></span> Great Dane Puppies. All rights reserved.
+                <p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
